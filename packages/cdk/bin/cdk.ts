@@ -41,8 +41,7 @@ export const retentionAndTransferStacks: CloudwatchLogsManagementProps[] = [
 		stack: 'content-api',
 		logShippingPrefixes: [
 			'/aws/lambda',
-			'content-api-CODE-trove',
-			'content-api-PROD-trove'
+			'content-api-trove',
 		]
 	},
 	{ stack: 'cms-fronts' },
