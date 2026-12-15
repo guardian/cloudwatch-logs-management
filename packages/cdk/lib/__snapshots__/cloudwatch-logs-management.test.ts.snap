@@ -78,7 +78,7 @@ exports[`The CloudwatchLogsManagement stack matches the snapshot 1`] = `
             },
           },
         },
-        "Handler": "handlers.setLogShipping",
+        "Handler": "handlers/index.setLogShipping",
         "LoggingConfig": {
           "LogFormat": "JSON",
         },
@@ -212,7 +212,7 @@ exports[`The CloudwatchLogsManagement stack matches the snapshot 1`] = `
             },
           },
         },
-        "Handler": "handlers.shipLogEntries",
+        "Handler": "handlers/index.shipLogEntries",
         "LoggingConfig": {
           "LogFormat": "JSON",
         },
