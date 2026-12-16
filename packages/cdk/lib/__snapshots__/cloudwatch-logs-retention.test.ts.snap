@@ -68,7 +68,7 @@ exports[`The CloudwatchLogsRetention stack matches the snapshot 1`] = `
             "STAGE": "PROD",
           },
         },
-        "Handler": "handlers.setRetention",
+        "Handler": "handlers/index.setRetention",
         "LoggingConfig": {
           "LogFormat": "JSON",
         },
@@ -79,7 +79,7 @@ exports[`The CloudwatchLogsRetention stack matches the snapshot 1`] = `
             "Arn",
           ],
         },
-        "Runtime": "nodejs22.x",
+        "Runtime": "nodejs26.x",
         "Tags": [
           {
             "Key": "App",

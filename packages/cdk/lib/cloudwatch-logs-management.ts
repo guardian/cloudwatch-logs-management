@@ -65,9 +65,9 @@ export class CloudwatchLogsManagement extends GuStack {
 			'ship-log-entries',
 			{
 				app: 'ship-log-entries',
-				runtime: Runtime.NODEJS_22_X,
+				runtime: Runtime.NODEJS_26_X,
 				fileName: 'ship-log-entries.zip',
-				handler: 'handlers.shipLogEntries',
+				handler: 'handlers/index.shipLogEntries',
 				timeout: Duration.seconds(5),
 				environment: {
 					LOG_KINESIS_STREAM: kinesisStreamArn,
@@ -134,9 +134,9 @@ export class CloudwatchLogsManagement extends GuStack {
 			'set-log-shipping',
 			{
 				app: 'set-log-shipping',
-				runtime: Runtime.NODEJS_22_X,
+				runtime: Runtime.NODEJS_26_X,
 				fileName: 'set-log-shipping.zip',
-				handler: 'handlers.setLogShipping',
+				handler: 'handlers/index.setLogShipping',
 				rules: [{ schedule: Schedule.rate(Duration.minutes(10)) }],
 				monitoringConfiguration: { noMonitoring: true },
 				environment: {

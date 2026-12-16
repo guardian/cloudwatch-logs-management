@@ -34,9 +34,9 @@ export class CloudwatchLogsRetention extends GuStack {
 
 		const setRetentionLambda = new GuScheduledLambda(this, 'set-retention', {
 			app: 'set-retention',
-			runtime: Runtime.NODEJS_22_X,
+			runtime: Runtime.NODEJS_26_X,
 			fileName: 'set-retention.zip',
-			handler: 'handlers.setRetention',
+			handler: 'handlers/index.setRetention',
 			rules: [{ schedule: Schedule.rate(Duration.hours(1)) }],
 			monitoringConfiguration: { noMonitoring: true },
 			environment: {
