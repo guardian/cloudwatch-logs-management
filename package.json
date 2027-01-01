@@ -18,7 +18,7 @@
     "@guardian/node-riffraff-artifact": "^0.3.2",
     "@guardian/prettier": "^11.0.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "25.6.0",
+    "@types/node": "26.6.12",
     "jest": "^30.4.2",
     "ts-jest": "^29.4.14",
     "typescript": "5.5.4"
